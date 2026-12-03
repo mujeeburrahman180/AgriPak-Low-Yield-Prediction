@@ -1,0 +1,10 @@
+{
+    "selected_model": "Logistic Regression",
+    "reason": "Logistic Regression was selected because it achieved the highest test accuracy (0.9187) and test F1 score (0.8832), while showing stable 5-fold cross-validation performance (mean F1 0.8859, standard deviation 0.0039). Gradient Boosting had marginally higher recall, so it remains a strong alternative when minimizing missed low-yield cases is the primary priority.",
+    "cv_f1_mean": 0.8859,
+    "cv_f1_std": 0.0039,
+    "test_accuracy": 0.9187,
+    "test_precision": 0.8884,
+    "test_recall": 0.878,
+    "test_f1": 0.8832
+}
