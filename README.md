@@ -51,7 +51,7 @@ This is an initial leakage sanity check, not proof that all leakage is absent.
 
 ```bash
 python src/data_cleaning.py
-
+```
 ## Week 2: Model Comparison and Cross-Validation
 
 ### Models Evaluated
